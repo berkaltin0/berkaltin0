@@ -26,8 +26,6 @@ An engineering project featuring technical feasibility studies, mathematical mod
 ### 🛡️ UEBA Anomaly Detection
 A containerized anomaly detection dashboard packaged with Docker and Streamlit, performing threat hunting via Isolation Forest and Z-score models on multi-source cybersecurity logs.
 
-## 🎸 Beyond Coding
-To recharge from the intensive engineering and software world, I produce music (and design cover art) with our rock band "SANKİ" and go camping in nature. I strongly believe that creative processes provide unique perspectives for analytical problem-solving.
 
 ## 📫 Get in Touch
 Feel free to reach out for collaborations, research internship opportunities, or just to chat about tech and music!
